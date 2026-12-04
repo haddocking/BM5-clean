@@ -6,6 +6,8 @@ assign (resi 185 and segid A)
         or
        (resi 7 and segid B)
         or
+       (resi 68 and segid B)
+        or
        (resi 70 and segid B)
         or
        (resi 99 and segid B)
@@ -25,8 +27,6 @@ assign (resi 185 and segid A)
        (resi 66 and segid B)
         or
        (resi 67 and segid B)
-        or
-       (resi 68 and segid B)
         or
        (resi 69 and segid B)
         or
@@ -76,6 +76,23 @@ assign (resi 3 and segid B)
 ) 2.0 2.0 0.0
 
 assign (resi 7 and segid B)
+(
+       (resi 185 and segid A)
+        or
+       (resi 183 and segid A)
+        or
+       (resi 184 and segid A)
+        or
+       (resi 186 and segid A)
+        or
+       (resi 187 and segid A)
+        or
+       (resi 191 and segid A)
+        or
+       (resi 222 and segid A)
+) 2.0 2.0 0.0
+
+assign (resi 68 and segid B)
 (
        (resi 185 and segid A)
         or

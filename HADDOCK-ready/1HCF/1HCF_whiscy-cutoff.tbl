@@ -8,6 +8,8 @@ assign (resi 24 and segid A)
         or
        (resi 353 and segid B)
         or
+       (resi 354 and segid B)
+        or
        (resi 357 and segid B)
         or
        (resi 378 and segid B)
@@ -51,8 +53,6 @@ assign (resi 24 and segid A)
        (resi 351 and segid B)
         or
        (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -83,6 +83,8 @@ assign (resi 52 and segid A)
         or
        (resi 353 and segid B)
         or
+       (resi 354 and segid B)
+        or
        (resi 357 and segid B)
         or
        (resi 378 and segid B)
@@ -126,8 +128,6 @@ assign (resi 52 and segid A)
        (resi 351 and segid B)
         or
        (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -158,80 +158,7 @@ assign (resi 55 and segid A)
         or
        (resi 353 and segid B)
         or
-       (resi 357 and segid B)
-        or
-       (resi 378 and segid B)
-        or
-       (resi 379 and segid B)
-        or
-       (resi 382 and segid B)
-        or
-       (resi 383 and segid B)
-        or
-       (resi 301 and segid B)
-        or
-       (resi 304 and segid B)
-        or
-       (resi 319 and segid B)
-        or
-       (resi 320 and segid B)
-        or
-       (resi 325 and segid B)
-        or
-       (resi 326 and segid B)
-        or
-       (resi 327 and segid B)
-        or
-       (resi 328 and segid B)
-        or
-       (resi 329 and segid B)
-        or
-       (resi 331 and segid B)
-        or
-       (resi 332 and segid B)
-        or
-       (resi 345 and segid B)
-        or
-       (resi 347 and segid B)
-        or
-       (resi 349 and segid B)
-        or
-       (resi 350 and segid B)
-        or
-       (resi 351 and segid B)
-        or
-       (resi 352 and segid B)
-        or
        (resi 354 and segid B)
-        or
-       (resi 355 and segid B)
-        or
-       (resi 356 and segid B)
-        or
-       (resi 358 and segid B)
-        or
-       (resi 374 and segid B)
-        or
-       (resi 375 and segid B)
-        or
-       (resi 376 and segid B)
-        or
-       (resi 377 and segid B)
-        or
-       (resi 380 and segid B)
-        or
-       (resi 381 and segid B)
-) 2.0 2.0 0.0
-
-assign (resi 57 and segid A)
-(
-       (resi 300 and segid B)
-        or
-       (resi 302 and segid B)
-        or
-       (resi 330 and segid B)
-        or
-       (resi 353 and segid B)
         or
        (resi 357 and segid B)
         or
@@ -276,8 +203,6 @@ assign (resi 57 and segid A)
        (resi 351 and segid B)
         or
        (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -308,6 +233,8 @@ assign (resi 96 and segid A)
         or
        (resi 353 and segid B)
         or
+       (resi 354 and segid B)
+        or
        (resi 357 and segid B)
         or
        (resi 378 and segid B)
@@ -352,7 +279,80 @@ assign (resi 96 and segid A)
         or
        (resi 352 and segid B)
         or
+       (resi 355 and segid B)
+        or
+       (resi 356 and segid B)
+        or
+       (resi 358 and segid B)
+        or
+       (resi 374 and segid B)
+        or
+       (resi 375 and segid B)
+        or
+       (resi 376 and segid B)
+        or
+       (resi 377 and segid B)
+        or
+       (resi 380 and segid B)
+        or
+       (resi 381 and segid B)
+) 2.0 2.0 0.0
+
+assign (resi 511 and segid A)
+(
+       (resi 300 and segid B)
+        or
+       (resi 302 and segid B)
+        or
+       (resi 330 and segid B)
+        or
+       (resi 353 and segid B)
+        or
        (resi 354 and segid B)
+        or
+       (resi 357 and segid B)
+        or
+       (resi 378 and segid B)
+        or
+       (resi 379 and segid B)
+        or
+       (resi 382 and segid B)
+        or
+       (resi 383 and segid B)
+        or
+       (resi 301 and segid B)
+        or
+       (resi 304 and segid B)
+        or
+       (resi 319 and segid B)
+        or
+       (resi 320 and segid B)
+        or
+       (resi 325 and segid B)
+        or
+       (resi 326 and segid B)
+        or
+       (resi 327 and segid B)
+        or
+       (resi 328 and segid B)
+        or
+       (resi 329 and segid B)
+        or
+       (resi 331 and segid B)
+        or
+       (resi 332 and segid B)
+        or
+       (resi 345 and segid B)
+        or
+       (resi 347 and segid B)
+        or
+       (resi 349 and segid B)
+        or
+       (resi 350 and segid B)
+        or
+       (resi 351 and segid B)
+        or
+       (resi 352 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -383,6 +383,8 @@ assign (resi 523 and segid A)
         or
        (resi 353 and segid B)
         or
+       (resi 354 and segid B)
+        or
        (resi 357 and segid B)
         or
        (resi 378 and segid B)
@@ -426,8 +428,6 @@ assign (resi 523 and segid A)
        (resi 351 and segid B)
         or
        (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -458,80 +458,7 @@ assign (resi 524 and segid A)
         or
        (resi 353 and segid B)
         or
-       (resi 357 and segid B)
-        or
-       (resi 378 and segid B)
-        or
-       (resi 379 and segid B)
-        or
-       (resi 382 and segid B)
-        or
-       (resi 383 and segid B)
-        or
-       (resi 301 and segid B)
-        or
-       (resi 304 and segid B)
-        or
-       (resi 319 and segid B)
-        or
-       (resi 320 and segid B)
-        or
-       (resi 325 and segid B)
-        or
-       (resi 326 and segid B)
-        or
-       (resi 327 and segid B)
-        or
-       (resi 328 and segid B)
-        or
-       (resi 329 and segid B)
-        or
-       (resi 331 and segid B)
-        or
-       (resi 332 and segid B)
-        or
-       (resi 345 and segid B)
-        or
-       (resi 347 and segid B)
-        or
-       (resi 349 and segid B)
-        or
-       (resi 350 and segid B)
-        or
-       (resi 351 and segid B)
-        or
-       (resi 352 and segid B)
-        or
        (resi 354 and segid B)
-        or
-       (resi 355 and segid B)
-        or
-       (resi 356 and segid B)
-        or
-       (resi 358 and segid B)
-        or
-       (resi 374 and segid B)
-        or
-       (resi 375 and segid B)
-        or
-       (resi 376 and segid B)
-        or
-       (resi 377 and segid B)
-        or
-       (resi 380 and segid B)
-        or
-       (resi 381 and segid B)
-) 2.0 2.0 0.0
-
-assign (resi 555 and segid A)
-(
-       (resi 300 and segid B)
-        or
-       (resi 302 and segid B)
-        or
-       (resi 330 and segid B)
-        or
-       (resi 353 and segid B)
         or
        (resi 357 and segid B)
         or
@@ -576,83 +503,6 @@ assign (resi 555 and segid A)
        (resi 351 and segid B)
         or
        (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
-        or
-       (resi 355 and segid B)
-        or
-       (resi 356 and segid B)
-        or
-       (resi 358 and segid B)
-        or
-       (resi 374 and segid B)
-        or
-       (resi 375 and segid B)
-        or
-       (resi 376 and segid B)
-        or
-       (resi 377 and segid B)
-        or
-       (resi 380 and segid B)
-        or
-       (resi 381 and segid B)
-) 2.0 2.0 0.0
-
-assign (resi 557 and segid A)
-(
-       (resi 300 and segid B)
-        or
-       (resi 302 and segid B)
-        or
-       (resi 330 and segid B)
-        or
-       (resi 353 and segid B)
-        or
-       (resi 357 and segid B)
-        or
-       (resi 378 and segid B)
-        or
-       (resi 379 and segid B)
-        or
-       (resi 382 and segid B)
-        or
-       (resi 383 and segid B)
-        or
-       (resi 301 and segid B)
-        or
-       (resi 304 and segid B)
-        or
-       (resi 319 and segid B)
-        or
-       (resi 320 and segid B)
-        or
-       (resi 325 and segid B)
-        or
-       (resi 326 and segid B)
-        or
-       (resi 327 and segid B)
-        or
-       (resi 328 and segid B)
-        or
-       (resi 329 and segid B)
-        or
-       (resi 331 and segid B)
-        or
-       (resi 332 and segid B)
-        or
-       (resi 345 and segid B)
-        or
-       (resi 347 and segid B)
-        or
-       (resi 349 and segid B)
-        or
-       (resi 350 and segid B)
-        or
-       (resi 351 and segid B)
-        or
-       (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -683,6 +533,8 @@ assign (resi 584 and segid A)
         or
        (resi 353 and segid B)
         or
+       (resi 354 and segid B)
+        or
        (resi 357 and segid B)
         or
        (resi 378 and segid B)
@@ -726,8 +578,6 @@ assign (resi 584 and segid A)
        (resi 351 and segid B)
         or
        (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -758,6 +608,8 @@ assign (resi 585 and segid A)
         or
        (resi 353 and segid B)
         or
+       (resi 354 and segid B)
+        or
        (resi 357 and segid B)
         or
        (resi 378 and segid B)
@@ -801,8 +653,6 @@ assign (resi 585 and segid A)
        (resi 351 and segid B)
         or
        (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -833,6 +683,8 @@ assign (resi 598 and segid A)
         or
        (resi 353 and segid B)
         or
+       (resi 354 and segid B)
+        or
        (resi 357 and segid B)
         or
        (resi 378 and segid B)
@@ -876,8 +728,6 @@ assign (resi 598 and segid A)
        (resi 351 and segid B)
         or
        (resi 352 and segid B)
-        or
-       (resi 354 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -908,6 +758,8 @@ assign (resi 614 and segid A)
         or
        (resi 353 and segid B)
         or
+       (resi 354 and segid B)
+        or
        (resi 357 and segid B)
         or
        (resi 378 and segid B)
@@ -952,7 +804,80 @@ assign (resi 614 and segid A)
         or
        (resi 352 and segid B)
         or
+       (resi 355 and segid B)
+        or
+       (resi 356 and segid B)
+        or
+       (resi 358 and segid B)
+        or
+       (resi 374 and segid B)
+        or
+       (resi 375 and segid B)
+        or
+       (resi 376 and segid B)
+        or
+       (resi 377 and segid B)
+        or
+       (resi 380 and segid B)
+        or
+       (resi 381 and segid B)
+) 2.0 2.0 0.0
+
+assign (resi 626 and segid A)
+(
+       (resi 300 and segid B)
+        or
+       (resi 302 and segid B)
+        or
+       (resi 330 and segid B)
+        or
+       (resi 353 and segid B)
+        or
        (resi 354 and segid B)
+        or
+       (resi 357 and segid B)
+        or
+       (resi 378 and segid B)
+        or
+       (resi 379 and segid B)
+        or
+       (resi 382 and segid B)
+        or
+       (resi 383 and segid B)
+        or
+       (resi 301 and segid B)
+        or
+       (resi 304 and segid B)
+        or
+       (resi 319 and segid B)
+        or
+       (resi 320 and segid B)
+        or
+       (resi 325 and segid B)
+        or
+       (resi 326 and segid B)
+        or
+       (resi 327 and segid B)
+        or
+       (resi 328 and segid B)
+        or
+       (resi 329 and segid B)
+        or
+       (resi 331 and segid B)
+        or
+       (resi 332 and segid B)
+        or
+       (resi 345 and segid B)
+        or
+       (resi 347 and segid B)
+        or
+       (resi 349 and segid B)
+        or
+       (resi 350 and segid B)
+        or
+       (resi 351 and segid B)
+        or
+       (resi 352 and segid B)
         or
        (resi 355 and segid B)
         or
@@ -981,17 +906,13 @@ assign (resi 300 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1000,6 +921,8 @@ assign (resi 300 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1021,13 +944,19 @@ assign (resi 300 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1041,9 +970,9 @@ assign (resi 300 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1064,8 +993,6 @@ assign (resi 300 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
-        or
-       (resi 626 and segid A)
 ) 2.0 2.0 0.0
 
 assign (resi 302 and segid B)
@@ -1076,17 +1003,13 @@ assign (resi 302 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1095,6 +1018,8 @@ assign (resi 302 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1116,13 +1041,19 @@ assign (resi 302 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1136,9 +1067,9 @@ assign (resi 302 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1159,8 +1090,6 @@ assign (resi 302 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
-        or
-       (resi 626 and segid A)
 ) 2.0 2.0 0.0
 
 assign (resi 330 and segid B)
@@ -1171,17 +1100,13 @@ assign (resi 330 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1190,6 +1115,8 @@ assign (resi 330 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1211,13 +1138,19 @@ assign (resi 330 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1231,9 +1164,9 @@ assign (resi 330 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1254,8 +1187,6 @@ assign (resi 330 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
-        or
-       (resi 626 and segid A)
 ) 2.0 2.0 0.0
 
 assign (resi 353 and segid B)
@@ -1266,17 +1197,13 @@ assign (resi 353 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1285,6 +1212,8 @@ assign (resi 353 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1306,13 +1235,19 @@ assign (resi 353 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1326,9 +1261,9 @@ assign (resi 353 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1349,8 +1284,103 @@ assign (resi 353 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
+) 2.0 2.0 0.0
+
+assign (resi 354 and segid B)
+(
+       (resi 24 and segid A)
+        or
+       (resi 52 and segid A)
+        or
+       (resi 55 and segid A)
+        or
+       (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
+        or
+       (resi 523 and segid A)
+        or
+       (resi 524 and segid A)
+        or
+       (resi 584 and segid A)
+        or
+       (resi 585 and segid A)
+        or
+       (resi 598 and segid A)
+        or
+       (resi 614 and segid A)
         or
        (resi 626 and segid A)
+        or
+       (resi 22 and segid A)
+        or
+       (resi 23 and segid A)
+        or
+       (resi 25 and segid A)
+        or
+       (resi 26 and segid A)
+        or
+       (resi 27 and segid A)
+        or
+       (resi 42 and segid A)
+        or
+       (resi 43 and segid A)
+        or
+       (resi 44 and segid A)
+        or
+       (resi 53 and segid A)
+        or
+       (resi 54 and segid A)
+        or
+       (resi 57 and segid A)
+        or
+       (resi 94 and segid A)
+        or
+       (resi 98 and segid A)
+        or
+       (resi 114 and segid A)
+        or
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
+        or
+       (resi 521 and segid A)
+        or
+       (resi 522 and segid A)
+        or
+       (resi 525 and segid A)
+        or
+       (resi 526 and segid A)
+        or
+       (resi 527 and segid A)
+        or
+       (resi 531 and segid A)
+        or
+       (resi 555 and segid A)
+        or
+       (resi 557 and segid A)
+        or
+       (resi 583 and segid A)
+        or
+       (resi 586 and segid A)
+        or
+       (resi 587 and segid A)
+        or
+       (resi 594 and segid A)
+        or
+       (resi 596 and segid A)
+        or
+       (resi 600 and segid A)
+        or
+       (resi 610 and segid A)
+        or
+       (resi 611 and segid A)
+        or
+       (resi 624 and segid A)
+        or
+       (resi 625 and segid A)
 ) 2.0 2.0 0.0
 
 assign (resi 357 and segid B)
@@ -1361,17 +1391,13 @@ assign (resi 357 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1380,6 +1406,8 @@ assign (resi 357 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1401,13 +1429,19 @@ assign (resi 357 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1421,9 +1455,9 @@ assign (resi 357 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1444,8 +1478,6 @@ assign (resi 357 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
-        or
-       (resi 626 and segid A)
 ) 2.0 2.0 0.0
 
 assign (resi 378 and segid B)
@@ -1456,17 +1488,13 @@ assign (resi 378 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1475,6 +1503,8 @@ assign (resi 378 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1496,13 +1526,19 @@ assign (resi 378 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1516,9 +1552,9 @@ assign (resi 378 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1539,8 +1575,6 @@ assign (resi 378 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
-        or
-       (resi 626 and segid A)
 ) 2.0 2.0 0.0
 
 assign (resi 379 and segid B)
@@ -1551,17 +1585,13 @@ assign (resi 379 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1570,6 +1600,8 @@ assign (resi 379 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1591,13 +1623,19 @@ assign (resi 379 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1611,9 +1649,9 @@ assign (resi 379 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1634,8 +1672,6 @@ assign (resi 379 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
-        or
-       (resi 626 and segid A)
 ) 2.0 2.0 0.0
 
 assign (resi 382 and segid B)
@@ -1646,17 +1682,13 @@ assign (resi 382 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1665,6 +1697,8 @@ assign (resi 382 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1686,13 +1720,19 @@ assign (resi 382 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1706,9 +1746,9 @@ assign (resi 382 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1729,8 +1769,6 @@ assign (resi 382 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
-        or
-       (resi 626 and segid A)
 ) 2.0 2.0 0.0
 
 assign (resi 383 and segid B)
@@ -1741,17 +1779,13 @@ assign (resi 383 and segid B)
         or
        (resi 55 and segid A)
         or
-       (resi 57 and segid A)
-        or
        (resi 96 and segid A)
+        or
+       (resi 511 and segid A)
         or
        (resi 523 and segid A)
         or
        (resi 524 and segid A)
-        or
-       (resi 555 and segid A)
-        or
-       (resi 557 and segid A)
         or
        (resi 584 and segid A)
         or
@@ -1760,6 +1794,8 @@ assign (resi 383 and segid B)
        (resi 598 and segid A)
         or
        (resi 614 and segid A)
+        or
+       (resi 626 and segid A)
         or
        (resi 22 and segid A)
         or
@@ -1781,13 +1817,19 @@ assign (resi 383 and segid B)
         or
        (resi 54 and segid A)
         or
+       (resi 57 and segid A)
+        or
        (resi 94 and segid A)
         or
        (resi 98 and segid A)
         or
        (resi 114 and segid A)
         or
-       (resi 116 and segid A)
+       (resi 512 and segid A)
+        or
+       (resi 513 and segid A)
+        or
+       (resi 514 and segid A)
         or
        (resi 521 and segid A)
         or
@@ -1801,9 +1843,9 @@ assign (resi 383 and segid B)
         or
        (resi 531 and segid A)
         or
-       (resi 553 and segid A)
+       (resi 555 and segid A)
         or
-       (resi 554 and segid A)
+       (resi 557 and segid A)
         or
        (resi 583 and segid A)
         or
@@ -1824,7 +1866,5 @@ assign (resi 383 and segid B)
        (resi 624 and segid A)
         or
        (resi 625 and segid A)
-        or
-       (resi 626 and segid A)
 ) 2.0 2.0 0.0
 

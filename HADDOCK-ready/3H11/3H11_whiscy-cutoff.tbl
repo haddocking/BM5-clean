@@ -151,6 +151,57 @@ assign (resi 366 and segid A)
        (resi 474 and segid B)
 ) 2.0 2.0 0.0
 
+assign (resi 396 and segid A)
+(
+       (resi 240 and segid B)
+        or
+       (resi 342 and segid B)
+        or
+       (resi 346 and segid B)
+        or
+       (resi 349 and segid B)
+        or
+       (resi 350 and segid B)
+        or
+       (resi 351 and segid B)
+        or
+       (resi 399 and segid B)
+        or
+       (resi 470 and segid B)
+        or
+       (resi 471 and segid B)
+        or
+       (resi 472 and segid B)
+        or
+       (resi 473 and segid B)
+        or
+       (resi 241 and segid B)
+        or
+       (resi 242 and segid B)
+        or
+       (resi 243 and segid B)
+        or
+       (resi 306 and segid B)
+        or
+       (resi 343 and segid B)
+        or
+       (resi 344 and segid B)
+        or
+       (resi 347 and segid B)
+        or
+       (resi 396 and segid B)
+        or
+       (resi 397 and segid B)
+        or
+       (resi 398 and segid B)
+        or
+       (resi 468 and segid B)
+        or
+       (resi 469 and segid B)
+        or
+       (resi 474 and segid B)
+) 2.0 2.0 0.0
+
 assign (resi 397 and segid A)
 (
        (resi 240 and segid B)
@@ -1026,6 +1077,8 @@ assign (resi 240 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1077,8 +1130,6 @@ assign (resi 240 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1127,6 +1178,8 @@ assign (resi 342 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1178,8 +1231,6 @@ assign (resi 342 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1228,6 +1279,8 @@ assign (resi 346 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1279,8 +1332,6 @@ assign (resi 346 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1329,6 +1380,8 @@ assign (resi 349 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1380,8 +1433,6 @@ assign (resi 349 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1430,6 +1481,8 @@ assign (resi 350 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1481,8 +1534,6 @@ assign (resi 350 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1531,6 +1582,8 @@ assign (resi 351 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1582,8 +1635,6 @@ assign (resi 351 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1632,6 +1683,8 @@ assign (resi 399 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1683,8 +1736,6 @@ assign (resi 399 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1733,6 +1784,8 @@ assign (resi 470 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1784,8 +1837,6 @@ assign (resi 470 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1834,6 +1885,8 @@ assign (resi 471 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1885,8 +1938,6 @@ assign (resi 471 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -1935,6 +1986,8 @@ assign (resi 472 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -1986,8 +2039,6 @@ assign (resi 472 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
@@ -2036,6 +2087,8 @@ assign (resi 473 and segid B)
         or
        (resi 366 and segid A)
         or
+       (resi 396 and segid A)
+        or
        (resi 397 and segid A)
         or
        (resi 406 and segid A)
@@ -2087,8 +2140,6 @@ assign (resi 473 and segid B)
        (resi 392 and segid A)
         or
        (resi 395 and segid A)
-        or
-       (resi 396 and segid A)
         or
        (resi 407 and segid A)
         or
